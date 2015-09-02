@@ -1,4 +1,38 @@
-# Premières étapes de l'upgrade du website [Cycloperativa](cycloperativa.org)
+# Upgrade du website [Cycloperativa](cycloperativa.org)
 
 ## Templates 
-D'abord [, peut-être migration vers [Material Design Light](http://www.getmdl.io/templates/index.html) si nécessaire
+One-page website : d'abord [Bootstrap](http://getbootstrap.com/getting-started/), peut-être migration vers [Material Design Light](http://www.getmdl.io/templates/index.html) si nécessaire
+
+## Catégories
+### Homepage
+- mission
+- services
+- photos background (synchronisation FB)
+- (agenda synchronisé FB)
+
+### Équipe
+- photos
+- short présentation
+
+### Contact
+- text au lieu de formulaire
+- mail
+- appel bénévolat
+- icônes sociales
+- (TVA + admin)
+
+### Commande 
+- Google form habillé
+### Footer
+- contact
+- icônes sociales
+
+## Hébergement
+Github?
+récupérer l'admin du nom domaine .org
+
+## Extra features 
+- agenda synchronisé [Facebook](https://www.facebook.com/Cycloperativa)
+- dons (paypal ou matos)
+- carte des autres ateliers
+- timeline graphique de la cyclop
