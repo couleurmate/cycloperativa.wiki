@@ -1,3 +1,3 @@
 Bootstrap : 
-- (http://blacktie.co/)
-- (http://startbootstrap.com/template-categories/all/)
+- http://blacktie.co/
+- http://startbootstrap.com/template-categories/all/
