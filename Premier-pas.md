@@ -33,7 +33,8 @@ Github?
 récupérer l'admin du nom domaine .org
 
 ## Extra features 
-- agenda synchronisé [Facebook](https://www.facebook.com/Cycloperativa)
-- dons (paypal ou matos)
-- carte des autres ateliers
-- timeline graphique de la cyclop
+- agenda synchronisé [Facebook](https://www.facebook.com/Cycloperativa). Créer des labels événements "Cycloperativa", "Culturel", "Bourse à vélo", "Fête", ...
+- possibilité de remplir un formulaire de dons matériels
+- système de dons par transaction : Paypal, Eco Iris
+- carte des autres ateliers : création d'une carte interactive inspirée par la cartographie réalisée lors de la Vélorution Universelle
+- timeline graphique de la cyclop retraçant l'historique de l'ASBL
