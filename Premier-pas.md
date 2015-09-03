@@ -2,6 +2,7 @@
 
 ## Templates 
 One-page website : d'abord [Bootstrap](http://getbootstrap.com/getting-started/), peut-être migration vers [Material Design Light](http://www.getmdl.io/templates/index.html) si nécessaire
+Migration possible via [Material Design for Bootstrap](http://fezvrasta.github.io/bootstrap-material-design/)
 
 ## Catégories
 ### Homepage
