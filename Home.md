@@ -35,6 +35,7 @@ Migration possible via [Material Design for Bootstrap](http://fezvrasta.github.i
 ## Hébergement
 Github?
 récupérer l'admin du nom domaine .org
+https://developers.google.com/speed/pagespeed/insights/
 
 ## Extra features 
 - agenda synchronisé [Facebook](https://www.facebook.com/Cycloperativa). Créer des labels événements "Cycloperativa", "Culturel", "Bourse à vélo", "Fête", ... [Sunrise](http://startbootstrap.com/template-categories/all/) ? 
