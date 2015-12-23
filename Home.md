@@ -39,6 +39,7 @@ https://developers.google.com/speed/pagespeed/insights/
 
 ## Extra features 
 - agenda synchronisé [Facebook](https://www.facebook.com/Cycloperativa). Créer des labels événements "Cycloperativa", "Culturel", "Bourse à vélo", "Fête", ... [Sunrise](http://startbootstrap.com/template-categories/all/) ? 
+- http://www.slidesjs.com/
 - possibilité de remplir un formulaire de dons matériels
 - système de dons par transaction : Paypal, Eco Iris
 - carte des autres ateliers : création d'une carte interactive inspirée par la cartographie réalisée lors de la Vélorution Universelle
